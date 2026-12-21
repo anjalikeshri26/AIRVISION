@@ -1,0 +1,16 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#15181b;color:#d9dee0;font:14px Inter,system-ui,sans-serif}
+header{display:flex;gap:24px;align-items:center;padding:12px 20px;border-bottom:1px solid #2b3034}header b{letter-spacing:.12em}nav{flex:1;display:flex;gap:8px}
+button,select{background:#20252a;color:inherit;border:1px solid #343b41;border-radius:5px;padding:7px 12px;cursor:pointer}
+button:hover,.on{border-color:#4de8e0}.primary{background:#4de8e0;color:#08191a;width:100%}
+#studio{display:grid;grid-template-columns:240px 1fr 260px;gap:16px;padding:16px}
+.cam,.stage{position:relative;background:#090b0d;border:1px solid #2b3034}
+.cam{aspect-ratio:4/3;margin-bottom:8px}.cam>*{position:absolute;width:100%;height:100%;transform:scaleX(-1)}
+ul{padding-left:18px;color:#8d979d;line-height:1.9}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+#canvas{display:block;width:100%;touch-action:none;cursor:crosshair;background:linear-gradient(#ffffff0a 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#ffffff0a 1px,transparent 1px) 0 0/40px 40px}
+#cursor{position:absolute;width:14px;height:14px;margin:-7px;border:2px solid #fff;border-radius:50%;pointer-events:none}
+img{max-width:100%}#gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:20px}
+@media(max-width:900px){#studio{grid-template-columns:1fr}#studio section{order:-1}}
+#home,#art,#lab,#talk,#learn,#games,#settings{padding:24px;max-width:1160px;margin:auto}main button,main input,main select{margin:4px}#settings label{display:block;margin:8px 0}h1{font-size:56px;margin:40px 0 8px}header{flex-wrap:wrap}nav{flex-wrap:wrap}.stage{overflow:auto}#wrap{position:relative}
+#guide{position:absolute;inset:0;width:100%;pointer-events:none}
