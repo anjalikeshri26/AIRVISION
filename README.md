@@ -1,8 +1,6 @@
 # ✨ AIRVISION — Draw in the Air. Let AI See Your Imagination.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Project-AI%20%26%20Computer%20Vision-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Project-AI%20%26%20Computer%20Vision-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=node.js&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge\&logo=node.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-blue?style=for-the-badge](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)" /> \</p>
-
-\<p align="center">   \<b>A camera-powered AI experience that transforms gestures and drawings into intelligent digital interactions.\</b> \</p>
+A camera-powered AI experience that transforms gestures and drawings into intelligent digital interactions.
 
 ---
 
@@ -222,8 +220,5 @@ See the [LICENSE](LICENSE) file for details.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with curiosity, creativity and AI. ✨\</b>
-&#x20; \<br/>
-&#x20; \<i>Draw beyond the screen. Imagine beyond the ordinary.\</i>
-\</p>
+Built with curiosity, creativity and AI. ✨
+Draw beyond the screen. Imagine beyond the ordinary.
